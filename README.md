@@ -14,7 +14,7 @@ Una elegante tienda online de plantas desarrollada con React y Vite. Transforma 
 
 ## 🚀 Demo en Vivo
 
-[Ver Demo](https://tu-demo-url.com) <!-- Reemplaza con tu URL de demo -->
+[Ver Demo](https://plants-shop-react.netlify.app/) <!-- Reemplaza con tu URL de demo -->
 
 
 ## 🛠️ Tecnologías Utilizadas
